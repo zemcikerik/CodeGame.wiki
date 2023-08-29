@@ -1,1 +1,1 @@
-![Evaluation Package Diagram](https://github.com/zemcikerik/CodeGame/assets/52759973/d64e8780-bf93-4f5e-a050-fd4f21ec7b11)
+![Evaluation Package Diagram](https://github.com/zemcikerik/CodeGame/assets/52759973/b4e1de72-2f06-4952-96c2-0c9c8e7926bf)
