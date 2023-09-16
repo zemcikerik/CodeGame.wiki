@@ -4,7 +4,7 @@ This wiki contains UML diagrams that were required by courses at university.
 For information about this project, check README.md on the main repo.
 
 ### UML
-* [Main Package Diagram](UML-‐-Compilation-Package-Diagram)
+* [Main Package Diagram](UML-‐-Main-Package-Diagram)
 * [Problem Package Diagram](UML-‐-Problems-Package-Diagram)
 * [Compilation Package Diagram](UML-‐-Compilation-Package-Diagram)
 * [Program Package Diagram](UML-‐-Programs-Package-Diagram)
